@@ -1,0 +1,25 @@
+{
+  "name": "php_learning_app.github.io",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000P\u0000H\u0000P\u0000_\u0000L\u0000e\u0000a\u0000r\u0000n\u0000i\u0000n\u0000g\u0000_\u0000A\u0000p\u0000p\u0000.\u0000g\u0000i\u0000t\u0000h\u0000h\u0000u\u0000b\u0000.\u0000i\u0000o\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+    "build": "npx tailwindcss -i ./css/input.css -o ./css/tailwind.css",
+    "watch": "npx tailwindcss -i ./css/input.css -o ./css/tailwind.css --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RumanCodes/PHP_Learning_App.github.io.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/RumanCodes/PHP_Learning_App.github.io/issues"
+  },
+  "homepage": "https://github.com/RumanCodes/PHP_Learning_App.github.io#readme",
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  }
+}
